@@ -1,0 +1,279 @@
+* {
+    scroll-behavior: smooth
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+
+body {
+  margin: 0;
+  
+  color: #fff;
+  background: url('../img/logo/photo_2025-09-26_11-41-11.jpg') no-repeat center center fixed;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+
+
+div {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p, a {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+a {
+  font-family: serif;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  justify-content: space-between;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 200px;
+}
+
+.hero h1 {
+  font-size: 2em;
+  margin-bottom: 40px;
+  text-shadow: 1px 1px 3px #000;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  color: #ff1e0036;
+}
+
+.btn {
+  padding: 15px 30px;
+  background-color: #fff;
+  color: #8B4513;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: hwb(0 0% 0% / 0.308);
+}
+
+.btn.secondary {
+  background-color: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.about {
+  padding: 80px 20px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  color: #fff;
+
+}
+
+.about h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  color: #FFD700;
+}
+
+.about p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.about {
+  padding: 80px 20px;
+  background:url('../i\ 3.png') no-repeat center center;
+  background-size: cover;
+  backdrop-filter: blur(2px);
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  color: #fff;
+}
+
+.about h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  color: #FFD700;
+}
+
+.about p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.line {
+    color: beige;
+}
+
+hr {
+    margin-top: 20px;
+}
+
+.team {
+  padding: 80px 20px;
+  background-color: #1a1a1a;
+  color: #fff;
+  text-align: center;
+}
+
+.team-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.team h2 {
+  margin-bottom: 30px; /* отступ вниз от заголовка */
+  text-align: center;
+}
+
+.team-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.team-content {
+  text-align: center;
+}
+
+.team-content img {
+  width: 300px;
+  height: auto;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.team h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #FFD700;
+}
+
+.team p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.team {
+  padding: 80px 20px;
+  background:url('../img/i.webp') no-repeat center center;
+  background-size: cover;
+  backdrop-filter: blur(2px);
+  text-align: center;
+}
+
+.contact {
+  background-color: #111;
+  padding: 40px 20px;
+  color: #fff;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo-area img {
+  width: 80px;
+  height: auto;
+}
+
+.logo-text h3 {
+  font-size: 1.5em;
+  margin: 0;
+  color: #fff;
+}
+
+.logo-text .stars {
+  color: #FFD700;
+  font-size: 1.2em;
+  margin-top: 5px;
+}
+
+.contact-info {
+  text-align: right;
+}
+
+.phone {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.support-btn {
+  background-color: #4B2E1E;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.support-btn:hover {
+  background-color: #FFD700;
+  color: #000;
+}
